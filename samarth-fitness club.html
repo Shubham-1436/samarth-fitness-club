@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Samarth Fitness Club</title>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+<style>
+* { margin:0; padding:0; box-sizing:border-box; scroll-behavior: smooth; }
+body { font-family: 'Roboto', sans-serif; background:#f2f2f2; color:#222; }
+
+header { position: sticky; top:0; background:#1e1e1e; color:#fff; padding:15px 20px; display:flex; justify-content:space-between; align-items:center; z-index:1000; }
+header h1 { font-size:24px; font-weight:700; }
+nav a { color:#fff; text-decoration:none; margin-left:20px; font-weight:500; transition: color 0.3s; }
+nav a:hover { color:#f39c12; }
+
+.hero { 
+    background: url('https://images.unsplash.com/photo-1605296867304-46d5465a13f1?auto=format&fit=crop&w=1400&q=80') center/cover no-repeat;
+    color:white; padding:120px 20px; text-align:center; text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+}
+.hero h1 { font-size:48px; margin-bottom:15px; color: #f39c12; }
+.hero p { font-size:20px; max-width:700px; margin:auto; color: #fff; }
+
+.section { padding:60px 20px; text-align:center; }
+.section h2 { font-size:36px; margin-bottom:20px; color:#1e1e1e; }
+.section p { font-size:18px; margin-bottom:20px; }
+
+.flex-grid { display:flex; justify-content:center; gap:30px; flex-wrap:wrap; margin-top:20px; }
+.card { background:#fff; padding:25px; border-radius:15px; box-shadow:0 8px 20px rgba(0,0,0,0.1); min-width:200px; transition: transform 0.3s, box-shadow 0.3s; cursor:pointer;}
+.card:hover { transform: translateY(-5px); box-shadow:0 12px 25px rgba(0,0,0,0.15); }
+
+.btn { display:inline-block; padding:12px 25px; margin-top:15px; background:#1e1e1e; color:#fff; border:none; border-radius:8px; cursor:pointer; font-weight:500; transition: background 0.3s, transform 0.3s; text-decoration:none; }
+.btn:hover { background:#f39c12; transform: translateY(-3px); }
+
+.contact form { margin-top:25px; display:flex; flex-direction:column; max-width:450px; margin-left:auto; margin-right:auto; gap:15px; }
+input, select, textarea { padding:12px; border-radius:8px; border:1px solid #ccc; width:100%; font-size:16px; }
+button.submit-btn { width:100%; }
+
+.testimonial { background:#fff; padding:25px; margin:15px; border-radius:15px; box-shadow:0 8px 20px rgba(0,0,0,0.1); max-width:400px; display:inline-block; vertical-align:top; }
+.testimonial p { font-style:italic; margin-bottom:10px; }
+.testimonial h4 { font-weight:700; }
+
+.faq { max-width:800px; margin:auto; text-align:left; }
+.faq h3 { cursor:pointer; margin-bottom:10px; background:#1e1e1e; color:#fff; padding:12px; border-radius:8px; transition: background 0.3s; }
+.faq h3:hover { background:#f39c12; }
+.faq p { display:none; padding:10px 15px; background:#fff; border-radius:8px; margin-bottom:10px; }
+
+table { border-collapse: collapse; margin: auto; width:100%; max-width:800px; }
+table th, table td { border:1px solid #ccc; padding:12px; }
+table th { background:#1e1e1e; color:#fff; }
+table tr:nth-child(even) { background:#f9f9f9; }
+table tr:nth-child(odd) { background:#fff; }
+table tr.girls { background:#fce4ec; }
+
+footer { background:#1e1e1e; color:#fff; padding:25px; text-align:center; margin-top:40px; font-size:14px; }
+footer a { color:#fff; text-decoration:none; margin:0 10px; transition: color 0.3s; }
+footer a:hover { color:#f39c12; }
+
+@media(max-width:768px){ .flex-grid { flex-direction:column; gap:20px; } nav a { margin-left:10px; font-size:14px; } table, table th, table td { font-size:14px; } }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Samarth Fitness Club</h1>
+    <nav>
+        <a href="#services">Services</a>
+        <a href="#trainers">Trainers</a>
+        <a href="#offers">Offers</a>
+        <a href="#timetable">Timetable</a>
+        <a href="#about">About</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Transform Your Life at Samarth Fitness Club</h1>
+    <p>Join our state-of-the-art fitness club for AC & Non-AC workouts with Music Entertainment, expert guidance, and a healthier, stronger you.</p>
+</section>
+
+<section id="services" class="section">
+    <h2>Our Services</h2>
+    <div class="flex-grid">
+        <div class="card">AC</div>
+        <div class="card">Non-AC</div>
+        <div class="card">Music Entertainment</div>
+    </div>
+</section>
+
+<section id="trainers" class="section">
+    <h2>Our Trainers</h2>
+    <div class="flex-grid">
+        <div class="card">
+            <h3>Hitesh Sharma</h3>
+            <p>Certified fitness trainer with over 5 years of experience in strength training, cardio, and personalized workout programs.</p>
+        </div>
+        <div class="card">
+            <h3>Himesh Patil</h3>
+            <p>Certified fitness trainer with over 5 years of experience in strength training, cardio, and personalized workout programs.</p>
+        </div>
+    </div>
+</section>
+
+<section id="offers" class="section">
+    <h2>Special Offers</h2>
+    <div class="flex-grid">
+        <div class="card">
+            <h3>1 Month Membership</h3>
+            <p>With Trainer: ₹2,500 | Without Trainer: ₹1,100</p>
+            <button class="btn">Select Plan</button>
+        </div>
+        <div class="card">
+            <h3>3 Month Membership</h3>
+            <p>With Trainer: ₹4,500 | Without Trainer: ₹3,500</p>
+            <button class="btn">Select Plan</button>
+        </div>
+        <div class="card">
+            <h3>6 Month Membership</h3>
+            <p>With Trainer: ₹7,500 | Without Trainer: ₹6,000</p>
+            <button class="btn">Select Plan</button>
+        </div>
+    </div>
+</section>
+
+<section id="timetable" class="section">
+    <h2>Gym Timetable</h2>
+    <table>
+        <thead>
+            <tr><th>Batch</th><th>Time</th><th>Remarks</th></tr>
+        </thead>
+        <tbody>
+            <tr><td>Batch 1</td><td>4:00 AM - 5:00 AM</td><td>Boys & Girls</td></tr>
+            <tr><td>Batch 2</td><td>5:00 AM - 6:00 AM</td><td>Boys & Girls</td></tr>
+            <tr><td>Batch 3</td><td>6:00 AM - 7:00 AM</td><td>Boys & Girls</td></tr>
+            <tr class="girls"><td>Batch 4</td><td>7:00 AM - 9:00 AM</td><td>Girls Only</td></tr>
+            <tr><td>Batch 5</td><td>9:00 AM - 10:00 AM</td><td>Boys & Girls</td></tr>
+            <tr><td>Batch 6</td><td>10:00 AM - 11:00 AM</td><td>Boys & Girls</td></tr>
+            <tr><td>Batch 7</td><td>11:00 AM - 12:00 PM</td><td>Boys & Girls</td></tr>
+            <tr class="girls"><td>Batch 8</td><td>5:00 PM - 7:00 PM</td><td>Girls Only</td></tr>
+            <tr><td>Batch 9</td><td>7:00 PM - 8:00 PM</td><td>Boys & Girls</td></tr>
+            <tr><td>Batch 10</td><td>8:00 PM - 9:00 PM</td><td>Boys & Girls</td></tr>
+        </tbody>
+    </table>
+</section>
+
+<section id="about" class="section">
+    <h2>About Us</h2>
+    <p>Samarth Fitness Club has been helping individuals achieve their fitness goals for over 5 years. Our mission is to provide a safe, motivating, and effective environment for everyone. From beginners to advanced athletes, we focus on strength, endurance, flexibility, and overall wellness.</p>
+</section>
+
+<section id="testimonials" class="section">
+    <h2>Testimonials</h2>
+    <div class="flex-grid">
+        <div class="testimonial"><p>"The trainers are amazing! I achieved my fitness goals faster than I expected."</p><h4>- Rajesh K.</h4></div>
+        <div class="testimonial"><p>"Excellent facilities and friendly staff. Highly recommend Samarth Fitness Club."</p><h4>- Priya S.</h4></div>
+    </div>
+</section>
+
+<section id="faq" class="section">
+    <h2>FAQ</h2>
+    <div class="faq">
+        <h3>What are the gym timings?</h3>
+        <p>We are open from 5:00 AM to 11:00 PM daily.</p>
+        <h3>Do you offer personal training?</h3>
+        <p>Yes, personal training is available for all members.</p>
+        <h3>Is there a trial membership?</h3>
+        <p>Yes, we offer a 3-day trial for first-time visitors.</p>
+    </div>
+</section>
+
+<section id="contact" class="section contact">
+    <h2>Contact & Workout Details</h2>
+    <p>Owner: Shubham Pawar</p>
+    <p>Phone: 9969181065</p>
+    <p>Address: Opposite Tharwani Solitaire, Omkar Nagar, Varap</p>
+
+    <form onsubmit="submitForm(event)">
+        <input type="text" placeholder="Full Name" name="name" required>
+        <input type="number" placeholder="Age" name="age" required>
+        <select name="gender" required>
+            <option value="" disabled selected>Select Gender</option>
+            <option value="Male">Male</option>
+            <option value="Female">Female</option>
+            <option value="Other">Other</option>
+        </select>
+        <input type="number" placeholder="Weight (kg)" name="weight" required>
+        <input type="number" placeholder="Height (cm)" name="height" required>
+        <textarea placeholder="Daily Routine / Notes" name="routine" rows="4"></textarea>
+        <input type="email" placeholder="Email" name="email" required>
+        <button type="submit" class="btn submit-btn">Submit Details</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2025 Samarth Fitness Club. All Rights Reserved.</p>
+    <div>
+        <a href="https://instagram.com" target="_blank">Instagram</a> |
+        <a href="https://facebook.com" target="_blank">Facebook</a> |
+        <a href="https://twitter.com" target="_blank">Twitter</a> |
+        <a href="https://youtube.com" target="_blank">YouTube</a>
+    </div>
+</footer>
+
+<script>
+const faqItems = document.querySelectorAll('.faq h3');
+faqItems.forEach(item => {
+    item.addEventListener('click', () => {
+        const p = item.nextElementSibling;
+        p.style.display = p.style.display === 'block' ? 'none' : 'block';
+    });
+});
+
+function submitForm(e){
+    e.preventDefault();
+    alert('Thank you! Your details have been submitted.');
+    e.target.reset();
+}
+</script>
+
+</body>
+</html>
